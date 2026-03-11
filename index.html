@@ -1,22 +1,136 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-<title>Mon entreprise</title>
 <meta charset="UTF-8">
+<title>Mon Entreprise</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:#111;
+color:white;
+padding:60px;
+text-align:center;
+}
+
+header h1{
+font-size:48px;
+margin:0;
+}
+
+header p{
+font-size:20px;
+opacity:0.8;
+}
+
+button{
+background:#0077ff;
+border:none;
+color:white;
+padding:15px 30px;
+font-size:18px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.section{
+padding:60px;
+text-align:center;
+}
+
+.services{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:30px;
+width:250px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+footer{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+</style>
+
 </head>
 
-<body style="font-family:Arial;text-align:center">
+<body>
 
-<h1>Bienvenue sur le site de mon entreprise</h1>
+<header>
 
-<p>Nous proposons des services professionnels.</p>
+<h1>Mon Entreprise</h1>
+<p>Des services professionnels pour vos projets</p>
+
+<button>Nous contacter</button>
+
+</header>
+
+<section class="section">
 
 <h2>Nos services</h2>
-<p>Service 1</p>
-<p>Service 2</p>
+
+<div class="services">
+
+<div class="card">
+<h3>Service 1</h3>
+<p>Description du service.</p>
+</div>
+
+<div class="card">
+<h3>Service 2</h3>
+<p>Description du service.</p>
+</div>
+
+<div class="card">
+<h3>Service 3</h3>
+<p>Description du service.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Pourquoi nous choisir</h2>
+
+<p>✔ Travail professionnel</p>
+<p>✔ Clients satisfaits</p>
+<p>✔ Service rapide</p>
+
+</section>
+
+<section class="section">
 
 <h2>Contact</h2>
+
 <p>Email : contact@monentreprise.com</p>
+<p>Téléphone : 06 00 00 00 00</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Mon Entreprise</p>
+
+</footer>
 
 </body>
 </html>
